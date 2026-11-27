@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+/dataset/
+/aerial/
+/runs/
+/runs_mri/
+/val_deformable_results/
+/val_kan_results/
+*.pth
+*.pt
+/val_*diagnostics.csv

@@ -1,0 +1,13 @@
+torch
+numpy
+scipy
+pandas
+nibabel
+Pillow
+matplotlib
+seaborn
+
+# KAN layers used by the MRI and aerial models (pinned upstream commits).
+convkan @ git+https://github.com/StarostinV/convkan.git@24c06378cdbd7c81510619e5ad064766519edf42
+fastkan @ git+https://github.com/ZiyaoLi/fast-kan.git@17b65401c252334fffb5e63c9852dd8316d29e69
+ConvKAN3D @ git+https://github.com/FirasBDarwish/ConvKAN3D.git@8389fed2ec86e9a3fb2cdacedabc23ee602bf017
